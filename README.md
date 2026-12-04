@@ -21,9 +21,9 @@
 
 I am a **Computer Engineering** student currently focusing on **Data Analytics**. I am actively building my technical foundation in **SQL Server, Microsoft Excel, Power BI, and Python**, complemented by my software development background in **C++** and web technologies. My goal is to combine data engineering fundamentals with analytical thinking to transform raw data into actionable insights.
 
-- 🔭 **Current Focus:** SQL Server, Advanced Excel (Power Query, Pivot Tables, Dashboards), Power BI, and Python for Data Analysis.
+- 🔭 **Current Focus:** SQL Server, Advanced Excel (Power Query, Pivot Tables, Dashboards), Power BI, and Python (Pandas, NumPy, Jupyter).
 - 🎓 **Education:** B.Sc. in Computer Engineering
-- 💡 **Core Competencies:** Data Cleaning, ETL Processes, Interactive Dashboard Design, Database Querying & Problem Solving.
+- 💡 **Core Competencies:** Data Cleaning, ETL Processes, Exploratory Data Analysis (EDA), Interactive Dashboard Design & Database Querying.
 
 ---
 
@@ -39,17 +39,19 @@ I am a **Computer Engineering** student currently focusing on **Data Analytics**
   <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
 </p>
 
-**💻 Programming & Data Manipulation**
+**💻 Programming & Data Science**
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
 
-**⚙️ Tools & Version Control**
+**⚙️ Tools & Platforms**
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -64,6 +66,7 @@ I am a **Computer Engineering** student currently focusing on **Data Analytics**
 | Project | Tools Used | Description |
 | :--- | :--- | :--- |
 | **📊 Excel Data Analysis & Dashboards** | `Excel` `Power Query` `Pivot Tables` | Data cleaning, dynamic formulas (`XLOOKUP`, `SUMIFS`), and interactive KPI dashboards. |
+| **🐍 Exploratory Data Analysis (EDA)** | `Python` `Pandas` `NumPy` `Jupyter` | Data preprocessing, statistical analysis, and visual storytelling notebooks. |
 | **🗄️ SQL Server Learning & Queries** | `T-SQL` `SQL Server` | Structured repository covering DDL/DML, Joins, Subqueries, Stored Procedures, and Transactions. |
 | **🧮 C++ OOP Scientific Calculator** | `C++` `OOP` | Command-line scientific calculator built using Object-Oriented Programming principles. |
 | **🌐 Global Cargo Landing Page** | `HTML5` `CSS3` | Responsive modern web interface featuring dark mode support. |
